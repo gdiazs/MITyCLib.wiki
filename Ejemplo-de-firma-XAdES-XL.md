@@ -1,4 +1,4 @@
-El objetivo de este ejemplo es mostrar los pasos necesarios para realizar una firma XAdES-X-L sobre una firma XAdES-X tipo 1 (el tipo 2 sería análogo). En cuanto al tipo de firma, se elige firma Enveloped, por lo que es imprescindible entender el [ejemplo de firma Enveloped](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html) previamente ya que los conceptos son los mismos.
+El objetivo de este ejemplo es mostrar los pasos necesarios para realizar una firma XAdES-X-L sobre una firma XAdES-X tipo 1 (el tipo 2 sería análogo). En cuanto al tipo de firma, se elige firma Enveloped, por lo que es imprescindible entender el [ejemplo de firma Enveloped](Ejemplo-de-firma-Enveloped) previamente ya que los conceptos son los mismos.
 
 Siendo el documento original a firmar el siguiente:
 
@@ -156,9 +156,9 @@ Una firma XAdES-X-L Enveloped (construida sobre una firma XAdES-X tipo 1) en la 
 </documento>
 ```
 
-Si se compara esta firma con la firma [ejemplo XAdES-X](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-x-sign.html) se puede observar que lo que aporta sobre ella es que incluye tanto los certificados (tag *etsi:CertificateValues* dentro de las *UnsignedSignatureProperties*) como las respuestas OCSP o CRLs, en el caso de que el mecanismo para consultar el estado de los certificados sea el uso de CRLs (tag *etsi:RevocationValues* de  UnsignedSignatureProperties*). Gracias a estos elementos se podrá realizar la validación de la firma en el futuro incluso si las fuentes utilizadas para la verificación (servidores OCSPs o listas de revocación) ya no están disponibles.
+Si se compara esta firma con la firma [ejemplo XAdES-X](Ejemplo-de-firma-XAdES-X) se puede observar que lo que aporta sobre ella es que incluye tanto los certificados (tag *etsi:CertificateValues* dentro de las *UnsignedSignatureProperties*) como las respuestas OCSP o CRLs, en el caso de que el mecanismo para consultar el estado de los certificados sea el uso de CRLs (tag *etsi:RevocationValues* de  UnsignedSignatureProperties*). Gracias a estos elementos se podrá realizar la validación de la firma en el futuro incluso si las fuentes utilizadas para la verificación (servidores OCSPs o listas de revocación) ya no están disponibles.
 
-El programa de ejemplo extiende el [ejemplo de firma genérica](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/generic-sign.html) implementando aquellos métodos abstractos que lo hacen específico para el formato de firma XAdES-X-L. El código completo del ejemplo se puede ver [aquí](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/xref-test/es/mityc/javasign/xades/examples/signformats/XAdESXLSignature.html). También se puede ver el Javadoc asociado al ejemplo [aquí](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/testapidocs/es/mityc/javasign/xades/examples/signformats/XAdESXLSignature.html).
+El programa de ejemplo extiende el [ejemplo de firma genérica](Ejemplo-de-firma-XML-genérica) implementando aquellos métodos abstractos que lo hacen específico para el formato de firma XAdES-X-L. El código completo del ejemplo se puede ver [aquí](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/xref-test/es/mityc/javasign/xades/examples/signformats/XAdESXLSignature.html). También se puede ver el Javadoc asociado al ejemplo [aquí](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/testapidocs/es/mityc/javasign/xades/examples/signformats/XAdESXLSignature.html).
 
 La implementación del método abstracto *createDataToSign()* de la clase [GenericXMLSignature](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/testapidocs/es/mityc/javasign/xades/examples/GenericXMLSignature.html) es la siguiente:
 
@@ -185,7 +185,7 @@ protected DataToSign createDataToSign() {
 }
 ```
 
-Como se puede ver, el código es similar al mostrado en el [ejemplo de firma Enveloped](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html). La clave para elegir el formato XAdES-X-L y el tipo de XAdES-X (1 ó 2) sobre el que se construye la firma es establecerlo en el objeto [DataToSign](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/apidocs/es/mityc/firmaJava/libreria/xades/DataToSign.html):
+Como se puede ver, el código es similar al mostrado en el [ejemplo de firma Enveloped](Ejemplo-de-firma-Enveloped). La clave para elegir el formato XAdES-X-L y el tipo de XAdES-X (1 ó 2) sobre el que se construye la firma es establecerlo en el objeto [DataToSign](https://web.archive.org/web/20160111083931/http://oficinavirtual.mityc.es/componentes/mityclibxades/apidocs/es/mityc/firmaJava/libreria/xades/DataToSign.html):
 
 ```java
 dataToSign.setXadesFormat(EnumFormatoFirma.XAdES_X);
