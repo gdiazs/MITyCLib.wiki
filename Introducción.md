@@ -37,6 +37,6 @@ Actualmente existen tres tipos de ejemplos que se distribuyen con el código fue
   - [Validación básica de una firma](Ejemplo-de-validación-básica-de-una-firma)
   - [Validación completa de una firma](Ejemplo-de-validación-completa-de-una-firma)
 
-Los dos primeros tipos de ejemplos están relacionados con firmas. Puesto que todos los ejemplos serán muy parecidos es necesario conocer previamente un [ejemplo genérico de firma](Ejemplo-de-firma-Detached), sin importar que tipo y/o formato se esté utilizando.
+Los dos primeros tipos de ejemplos están relacionados con firmas. Puesto que todos los ejemplos serán muy parecidos es necesario conocer previamente un [ejemplo genérico de firma](Ejemplo-de-firma-XML-genérica), sin importar que tipo y/o formato se esté utilizando.
 
 El objetivo de los ejemplos es que sean fáciles de entender y autocontenidos. Por este motivo, aspectos tales como la configuración, la gestión de errores o los mensajes de logs no se han tenido en cuenta.
