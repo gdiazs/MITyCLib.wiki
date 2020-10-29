@@ -7,8 +7,8 @@
 
 ### Firma por tipos
 
-  - [Detached](Ejemplo de firma Detached)
-  - [Enveloped](Ejemplo de firma Enveloped)
+  - [Detached](Ejemplo-de-firma-Detached)
+  - [Enveloped](Ejemplo-de-firma-Enveloped)
   - [Enveloping](Ejemplo de firma Enveloping)
   - [Mixta](Ejemplo de firma Mixta)
 
