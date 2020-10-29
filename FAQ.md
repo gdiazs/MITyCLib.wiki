@@ -2,7 +2,7 @@
 
 **General**
 
-1. [¿Qué es MITyCLibXADES?](#¿que-es-MITyCLibXADES?)
+1. [¿Qué es MITyCLibXADES?](#que-es-mityclibxades)
 2. [¿Qué tipo de firmas se pueden construir?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#tipos-firmas)
 3. [¿Qué versiones de firmas están soportadas?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#versiones-firmas)
 4. [¿Quién debe usar MITyCLibXAdES?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#quien-debe-usarla)
@@ -18,7 +18,7 @@
 
 ### General
 
-#### ¿Qué es MITyCLibXADES?
+### ¿Que es MITyCLibXADES?
 
 **MITyCLibXADES** es una librería que forma parte del proyecto de Componentes que distribuye el Ministerio de Industria, Turismo y Comercio. Dicha librería proporciona la funcionalidad necesaria para el manejo de ficheros con metadatos tipo XML, uso de certificados, y para la construcción de firmas electrónicas XAdES, así como para su validación.
 
