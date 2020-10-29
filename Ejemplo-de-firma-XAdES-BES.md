@@ -1,4 +1,4 @@
-El objetivo de este ejemplo es mostrar los pasos necesarios para realizar una firma XAdES-BES. En cuanto al tipo de firma, se elige firma Enveloped, por lo que es imprescindible entender el [ejemplo de firma Enveloped](https://web.archive.org/web/20160115025608/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html) previamente ya que los conceptos son los mismos.
+El objetivo de este ejemplo es mostrar los pasos necesarios para realizar una firma XAdES-BES. En cuanto al tipo de firma, se elige firma Enveloped, por lo que es imprescindible entender el [ejemplo de firma Enveloped](Ejemplo-de-firma-Enveloped) previamente ya que los conceptos son los mismos.
 
 Siendo el documento original a firmar el siguiente:
 
