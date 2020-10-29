@@ -3,16 +3,16 @@
 **General**
 
 1. [¿Qué es MITyCLibXADES?](#qué-es-mityclibxades)
-2. [¿Qué tipo de firmas se pueden construir?](#)
-3. [¿Qué versiones de firmas están soportadas?](#)
-4. [¿Quién debe usar MITyCLibXAdES?](#)
-5. [¿Bajo qué licencia se distribuye?](#)
-6. [En caso de encontrar un error, ¿a quién debo dirigirme?](#)
+2. [¿Qué tipo de firmas se pueden construir?](#qué-tipo-de-firmas-se-pueden-construir)
+3. [¿Qué versiones de firmas están soportadas?](#qué-versiones-de-firmas-están-soportadas)
+4. [¿Quién debe usar MITyCLibXAdES?](#quién-debe-usar-mityclibxades)
+5. [¿Bajo qué licencia se distribuye?](#bajo-qué-licencia-se-distribuye)
+6. [En caso de encontrar un error, ¿a quién debo dirigirme?](#en-caso-de-encontrar-un-error-a-quién-debo-dirigirme)
 
 **Instalación**
 
-1. [Requisitos](#)
-2. [¿Cómo se instala?](#)
+1. [Requisitos](#requisitos)
+2. [¿Cómo se instala?](#cómo-se-instala)
 
 
 
@@ -36,25 +36,25 @@ Cada nivel de firma extiende de los anteriores. Los siguientes tipos de firma so
 
 ------
 
-**¿Qué versiones de firmas están soportadas?**
+### ¿Qué versiones de firmas están soportadas?
 
 Actualmente se soportan las versiones 1.1.1, 1.2.2 y 1.3.2
 
 ------
 
-**¿Quién debe usar MITyCLibXAdES?**
+### ¿Quién debe usar MITyCLibXAdES?
 
 Aquellos integradores que necesiten funcionalidades de firma y validación, y manejo de certificados.
 
 ------
 
-**¿Bajo qué licencia se distribuye?**
+### ¿Bajo qué licencia se distribuye?
 
 Bajo licencia EUPL v1.1. o posteriores.
 
 ------
 
-**En caso de encontrar un error, ¿a quién debo dirigirme?**
+### En caso de encontrar un error, ¿a quién debo dirigirme?
 
 Al Centro de Tecnologías del Plan Avanza, mediante correo electrónico en la dirección:
 
@@ -62,12 +62,12 @@ Al Centro de Tecnologías del Plan Avanza, mediante correo electrónico en la di
 
 ## Instalación
 
-**Requisitos**
+### Requisitos
 
 Máquina virtual Java 1.5 o superior(disponible descarga en [www.java.com](https://web.archive.org/web/20150807205355/http://www.java.com/)).
 
 ------
 
-**¿Cómo se instala?**
+### ¿Cómo se instala?
 
 Incluyendo el Jar de la propia librería y todas sus [dependencias](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/dependencies.html) en el *Classpath* de la aplicación que va a usar esta librería.
