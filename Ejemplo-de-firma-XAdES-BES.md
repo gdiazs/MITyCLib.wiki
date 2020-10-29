@@ -101,7 +101,7 @@ protected DataToSign createDataToSign() {
 }
 ```
 
-Como se puede ver, el código es similar al mostrado en el [ejemplo de firma Enveloped](https://web.archive.org/web/20160115025608/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html). La clave para elegir el formato XAdES-BES es establecerlo en el objeto [DataToSign](https://web.archive.org/web/20160115025608/http://oficinavirtual.mityc.es/componentes/mityclibxades/apidocs/es/mityc/firmaJava/libreria/xades/DataToSign.html):
+Como se puede ver, el código es similar al mostrado en el [ejemplo de firma Enveloped](Ejemplo-de-firma-Enveloped). La clave para elegir el formato XAdES-BES es establecerlo en el objeto [DataToSign](https://web.archive.org/web/20160115025608/http://oficinavirtual.mityc.es/componentes/mityclibxades/apidocs/es/mityc/firmaJava/libreria/xades/DataToSign.html):
 
 ```java
 dataToSign.setXadesFormat(EnumFormatoFirma.XAdES_BES);
