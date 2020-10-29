@@ -1,4 +1,4 @@
-El objetivo de este ejemplo es mostrar los pasos necesarios para realizar una firma XAdES-EPES. En cuanto al tipo de firma, se elige firma Enveloped, por lo que es imprescindible entender el [ejemplo de firma Enveloped](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html) previamente ya que los conceptos son los mismos.
+El objetivo de este ejemplo es mostrar los pasos necesarios para realizar una firma XAdES-EPES. En cuanto al tipo de firma, se elige firma Enveloped, por lo que es imprescindible entender el [ejemplo de firma Enveloped](Ejemplo-de-firma-Enveloped) previamente ya que los conceptos son los mismos.
 
 Siendo el documento original a firmar el siguiente:
 
@@ -86,7 +86,7 @@ Una firma XAdES-EPES Enveloped en la que se firma todo el documento completo ten
 
 Si se compara esta firma con la firma XAdES-BES se puede observar que lo que aporta sobre ella es información explícita de la política a utilizar (tag etsi:SignaturePolicyIdentifier).
 
-El programa de ejemplo extiende el [ejemplo de firma genérica](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/generic-sign.html) implementando aquellos métodos abstractos que lo hacen específico para el formato de firma XAdES-EPES. El código completo del ejemplo se puede ver [aquí](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/xref-test/es/mityc/javasign/xades/examples/signformats/XAdESEPESSignature.html). También se puede ver el Javadoc asociado al ejemplo [aquí](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/testapidocs/es/mityc/javasign/xades/examples/signformats/XAdESEPESSignature.html).
+El programa de ejemplo extiende el [ejemplo de firma genérica](Ejemplo-de-firma-XML-genérica) implementando aquellos métodos abstractos que lo hacen específico para el formato de firma XAdES-EPES. El código completo del ejemplo se puede ver [aquí](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/xref-test/es/mityc/javasign/xades/examples/signformats/XAdESEPESSignature.html). También se puede ver el Javadoc asociado al ejemplo [aquí](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/testapidocs/es/mityc/javasign/xades/examples/signformats/XAdESEPESSignature.html).
 
 La implementación del método abstracto *createDataToSign()* de la clase [GenericXMLSignature](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/testapidocs/es/mityc/javasign/xades/examples/GenericXMLSignature.html) es la siguiente:
 
@@ -108,7 +108,7 @@ protected DataToSign createDataToSign() {
 }
 ```
 
-Como se puede ver, el código es similar al mostrado en el [ejemplo de firma Enveloped](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html). La clave para realizar una firma con formato XAdES-EPES es establecer formato XAdES-BES en el objeto [DataToSign](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/apidocs/es/mityc/firmaJava/libreria/xades/DataToSign.html) y también explicitar la política a aplicar:
+Como se puede ver, el código es similar al mostrado en el [ejemplo de firma Enveloped](Ejemplo-de-firma-Enveloped). La clave para realizar una firma con formato XAdES-EPES es establecer formato XAdES-BES en el objeto [DataToSign](https://web.archive.org/web/20150907050317/http://oficinavirtual.mityc.es/componentes/mityclibxades/apidocs/es/mityc/firmaJava/libreria/xades/DataToSign.html) y también explicitar la política a aplicar:
 
 ```java
 dataToSign.setXadesFormat(EnumFormatoFirma.XAdES_BES);
