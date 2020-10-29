@@ -7,22 +7,22 @@
 
 ### Firma por tipos
 
-  - [Detached](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/detached-sign.html)
-  - [Enveloped](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloped-sign.html)
-  - [Enveloping](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/enveloping-sign.html)
-  - [Mixta](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/mixed-sign.html)
+  - [Detached](Ejemplo de firma Detached)
+  - [Enveloped](Ejemplo de firma Enveloped)
+  - [Enveloping](Ejemplo de firma Enveloping)
+  - [Mixta](Ejemplo de firma Mixta)
 
 ### Firma por formatos
 
-  - [XAdES-BES](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-bes-sign.html)
-  - [XAdES-EPES](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-epes-sign.html)
-  - [XAdES-T](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-t-sign.html)
-  - [XAdES-C](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-c-sign.html)
-  - [XAdES-X](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-x-sign.html)
-  - [XAdES-XL](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/xades-xl-sign.html)
+  - [XAdES-BES](Ejemplo de firma XAdES-BES)
+  - [XAdES-EPES](Ejemplo de firma XAdES-EPES)
+  - [XAdES-T](Ejemplo de firma XAdES-T)
+  - [XAdES-C](Ejemplo de firma XAdES-C)
+  - [XAdES-X](Ejemplo de firma XAdES-X)
+  - [XAdES-XL](Ejemplo de firma XAdES-X-L)
 
 ### Validaciones
 
-  - [Validación básica de una firma](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/basic-validation.html)
-  - [Validación completa de una firma](https://web.archive.org/web/20150807205416/http://oficinavirtual.mityc.es/componentes/mityclibxades/integrator-guide/complete-validation.html)
+  - [Validación básica de una firma](Ejemplo de validación básica de una firma)
+  - [Validación completa de una firma](Ejemplo de validación completa de una firma)
 
