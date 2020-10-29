@@ -19,7 +19,7 @@
   - [XAdES-T](Ejemplo-de-firma-XAdES-T)
   - [XAdES-C](Ejemplo-de-firma-XAdES-C)
   - [XAdES-X](Ejemplo-de-firma-XAdES-X)
-  - [XAdES-XL](Ejemplo-de-firma-XAdES-X-L)
+  - [XAdES-XL](Ejemplo-de-firma-XAdES-XL)
 
 ### Validaciones
 
