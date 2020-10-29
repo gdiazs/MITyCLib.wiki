@@ -1,30 +1,29 @@
-## Preguntas frecuentes
+# Preguntas frecuentes
 
 **General**
 
-1. [¿Qué es MITyCLibXADES?](#que-es-mityclibxades)
-2. [¿Qué tipo de firmas se pueden construir?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#tipos-firmas)
-3. [¿Qué versiones de firmas están soportadas?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#versiones-firmas)
-4. [¿Quién debe usar MITyCLibXAdES?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#quien-debe-usarla)
-5. [¿Bajo qué licencia se distribuye?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#licencia-de-distribucion)
-6. [En caso de encontrar un error, ¿a quién debo dirigirme?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#en-caso-de-error)
+1. [¿Qué es MITyCLibXADES?](#qué-es-mityclibxades)
+2. [¿Qué tipo de firmas se pueden construir?](#)
+3. [¿Qué versiones de firmas están soportadas?](#)
+4. [¿Quién debe usar MITyCLibXAdES?](#)
+5. [¿Bajo qué licencia se distribuye?](#)
+6. [En caso de encontrar un error, ¿a quién debo dirigirme?](#)
 
 **Instalación**
 
-1. [Requisitos](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#requisitos)
-2. [¿Cómo se instala?](https://web.archive.org/web/20150807205355/http://oficinavirtual.mityc.es/componentes/mityclibxades/faq.html#como-se-instala)
+1. [Requisitos](#)
+2. [¿Cómo se instala?](#)
 
 
 
-### General
+## General
 
-### ¿Que es MITyCLibXADES?
+### ¿Qué es MITyCLibXADES?
 
 **MITyCLibXADES** es una librería que forma parte del proyecto de Componentes que distribuye el Ministerio de Industria, Turismo y Comercio. Dicha librería proporciona la funcionalidad necesaria para el manejo de ficheros con metadatos tipo XML, uso de certificados, y para la construcción de firmas electrónicas XAdES, así como para su validación.
 
 ------
-
-**¿Qué tipo de firmas se pueden construir?**
+### ¿Qué tipo de firmas se pueden construir?
 
 Cada nivel de firma extiende de los anteriores. Los siguientes tipos de firma son, por orden:
 
