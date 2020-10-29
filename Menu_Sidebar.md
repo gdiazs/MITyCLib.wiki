@@ -1,7 +1,7 @@
 ## MITyCLibXAdES
 
-- [Introducción](introduccion.md)
-- [FAQ](faq.md)
+- [Introducción](Introducción)
+- [FAQ](FAQ)
 
 ## Ejemplos de uso
 
